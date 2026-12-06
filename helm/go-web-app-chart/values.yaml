@@ -7,7 +7,7 @@ replicaCount: 1
 image:
   repository: ayushkumar2026/go-web-app
   pullPolicy: IfNotPresent
-  tag: "47650088850"
+  tag: "47650229832"
 
 
 ingress:
